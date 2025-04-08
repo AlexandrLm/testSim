@@ -1,0 +1,11 @@
+/* Глобальные стили и переменные */
+@import './globals.css';
+
+/* Компоновка приложения */
+@import './layout.css';
+
+/* Компоненты */
+@import './components.css';
+
+/* Утилиты */
+@import './utilities.css'; 

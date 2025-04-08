@@ -1,0 +1,4 @@
+2025-04-08 14:35:59 error: checkMLServiceHealth: Ошибка проверки состояния ML-сервиса: 
+2025-04-08 14:35:59 error: checkMLServiceHealth: Не удалось подключиться к ML-сервису. Убедитесь, что ML-сервис запущен и доступен по адресу: http://localhost:5001
+2025-04-08 14:35:59 error: ML service is not available. Unable to detect anomalies.
+2025-04-08 14:35:59 error: Ошибка при проверке аномалий: ML service is not available
