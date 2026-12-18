@@ -1,5 +1,6 @@
 # Shop Simulator
-ngrok http http://localhost:3000    
+
+
 A web application that simulates an online store to generate user activity data for anomaly detection analysis using machine learning methods.
 
 ## Overview

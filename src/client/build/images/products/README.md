@@ -1,41 +1,41 @@
-# Папка с изображениями товаров
+# Product images folder
 
-В этой папке должны находиться изображения товаров для магазина.
+This folder holds the product images for the store.
 
-## Формат названий файлов
+## File naming
 
-1. Изображения товаров должны быть названы согласно следующему формату: `product-{ID}.jpg`, где {ID} - идентификатор товара
-2. Например: `product-1.jpg`, `product-2.jpg` и т.д.
-3. Рекомендуемый размер изображений: 600x600 пикселей
-4. Формат: JPG или JPEG
+1. Product images must be named `product-{ID}.jpg`, where {ID} is the product ID
+2. For example: `product-1.jpg`, `product-2.jpg`, and so on
+3. Recommended image size: 600x600 pixels
+4. Format: JPG or JPEG
 
-## Файл-заполнитель
+## Placeholder file
 
-Файл `placeholder.jpg` используется в качестве заполнителя, если изображение товара не найдено или не может быть загружено.
+`placeholder.jpg` is used as a placeholder when a product image is missing or cannot be loaded.
 
-## Импорт изображений
+## Importing images
 
-Вы можете заменить существующие изображения своими собственными, сохраняя тот же формат именования файлов. Система автоматически подберет соответствующее изображение для каждого товара на основе его ID.
+You can replace the existing images with your own as long as you keep the same file naming. The system automatically matches each product to its image by product ID.
 
-## Инструкции по добавлению изображений
+## Adding images
 
-1. Сохраняйте изображения в формате `.jpg` или `.png`
-2. Для лучшего отображения рекомендуется размер 300x300 пикселей
-3. Называйте файлы следующим образом: `product-1.jpg`, `product-2.jpg` и т.д.
-4. Нумеруйте изображения последовательно от 1 до количества товаров (по умолчанию 50)
+1. Save images as `.jpg` or `.png`
+2. A size of 300x300 pixels is recommended for the best display
+3. Name the files `product-1.jpg`, `product-2.jpg`, and so on
+4. Number the images sequentially from 1 to the number of products (50 by default)
 
-## Применение изменений
+## Applying changes
 
-После добавления изображений в эту папку их можно использовать в приложении следующими способами:
+After adding images to this folder, the application can use them in two ways:
 
-1. **Автоматически при запуске**: Если изображения названы правильно (например, `product-1.jpg`), они будут автоматически подхватываться приложением, так как пути к изображениям уже настроены в базе данных.
+1. **Automatically on startup**: if the images are named correctly (for example, `product-1.jpg`), the application picks them up automatically, because the image paths are already set in the database.
 
-2. **Пересоздание базы данных**: Если вы хотите пересоздать базу данных с новыми товарами, выполните следующую команду:
+2. **Reseeding the database**: to recreate the database with new products, run:
    ```
    cd src
    node ./server/utils/reseedDatabase.js
    ```
 
-## Примечание
+## Note
 
-Если изображение не найдено, товар будет отображаться с заглушкой для отсутствующего изображения. Убедитесь, что все файлы изображений существуют и у них правильные имена. 
+If an image is not found, the product is shown with a placeholder image. Make sure all image files exist and are named correctly.
